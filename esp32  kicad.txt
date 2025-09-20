@@ -1,0 +1,13 @@
+Capcitor: 
+c1, c2, c3, c4 - C_0402_1005Metric
+
+Push button: 
+SW_Tactile_SPST,S636Sx 
+
+Resister:
+R_0603_1608Metric
+
+
+LED:
+
+LED_0402_1005M 64mm

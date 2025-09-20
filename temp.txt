@@ -1,0 +1,19 @@
+ // Display current time on OLED
+  display.clearDisplay();
+  display.setCursor(0, 0);
+  display.print("Time: ");
+  display.println(timeClient.getFormattedTime());
+  display.println("--------------");
+  display.print("On Time:  ");
+  display.print(relayOnHour);
+  display.print(relayOnHourFirst);
+  display.print(":");
+  display.println(relayOnMinute);
+  display.println(relayOnMinuteFirst);
+  display.print("Off Time: ");
+  display.print(relayOffHour);
+  display.print(relayOffHourFirst);
+  display.print(":");
+  display.println(relayOffMinute);
+  display.println(relayOffMinuteFirst);
+  display.display();
